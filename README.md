@@ -24,9 +24,10 @@ distribution model accurate:
   native App Store build yet.
 - Android phone/tablet and Android TV have separate instruction cards but use the same Play package,
   `net.shai7.royalframe`.
-- While the Play release is in closed testing, both Android cards start at the tester opt-in URL.
-  The TV instructions use Google Play's remote-device picker so testers do not type URLs with a TV
-  remote.
+- Since 2026-12-13 the app is public on Google Play, so both Android cards and the QR
+  (`assets/qr-google-play.svg`) open the public store page. The TV instructions use Google Play's
+  remote-device picker so nobody types URLs with a TV remote. The old tester QR and `is.gd/royalframe`
+  (which still redirects to the testing opt-in) are no longer used on the site.
 
 ## Local preview
 
