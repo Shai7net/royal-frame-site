@@ -34,6 +34,23 @@ distribution model accurate:
 Serve this directory with any static HTTP server and open `index.html`. Do not rely on `file://`
 for final verification because browser behavior differs from a real origin.
 
+Run `python tools/check_site.py` to check local links and the device destinations. Test the
+homepage in both directions, including the gallery, motion control, QR code and four guides.
+The hero clock uses the visitor's device time. The photos and frames are examples and do not
+connect to a household.
+
+## Homepage assets
+
+The gallery uses WebP copies of five Android frame overlays and the app icon. The opening
+mountain lake is AI-generated for this site. The other four photos come from the app's
+sample collection on Unsplash, in file-number order
+[Adam Vradenburg](https://unsplash.com/photos/GA09PKfRIQY),
+[Sean Oulashin](https://unsplash.com/photos/KMn4VEeEPR8),
+[MIO ITO](https://unsplash.com/photos/tYNLwRxFsQc) and
+[Lukasz Szmigiel](https://unsplash.com/photos/ps2daRcXYes).
+The walkthrough uses the 2026-12-21 Android tablet screenshots with sample data.
+Heebo is served locally under the [SIL Open Font License](assets/Heebo-OFL.txt).
+
 ## Public contact
 
 Royal Frame is developed and operated by Shai Tiri and distributed under the HayotzerAI brand.

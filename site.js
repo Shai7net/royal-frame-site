@@ -1,7 +1,8 @@
 (() => {
   const root = document.documentElement;
   const button = document.querySelector("[data-language-toggle]");
-  const saved = localStorage.getItem("royal-frame-language");
+  let saved;
+  try { saved = localStorage.getItem("royal-frame-language"); } catch { /* Private browsing */ }
   const initial = saved === "en" ? "en" : "he";
 
   function applyLanguage(language) {
@@ -13,7 +14,7 @@
       button.textContent = english ? "עברית" : "English";
       button.setAttribute("aria-label", english ? "החלפה לעברית" : "Switch to English");
     }
-    localStorage.setItem("royal-frame-language", english ? "en" : "he");
+    try { localStorage.setItem("royal-frame-language", root.lang); } catch { /* Keep the in-page choice. */ }
   }
 
   if (button) {

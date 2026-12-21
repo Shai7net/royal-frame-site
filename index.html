@@ -4,134 +4,157 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Royal Frame turns Android and Windows screens into a connected digital photo frame for your home.">
-  <meta name="theme-color" content="#0a0e16">
+  <meta name="theme-color" content="#100e1d">
   <meta property="og:title" content="Royal Frame by HayotzerAI">
   <meta property="og:description" content="Your photos, your screens, one connected frame.">
-  <meta property="og:image" content="assets/royal-frame-hero.png">
+  <meta property="og:image" content="https://shai7net.github.io/royal-frame-site/assets/dusk.webp">
   <title>Royal Frame — המסגרת המשפחתית החכמה</title>
-  <link rel="icon" href="assets/royal-frame-icon.png">
+  <link rel="icon" href="assets/mark.webp">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="home.css">
+  <link rel="preload" href="assets/Heebo.ttf" as="font" type="font/ttf" crossorigin>
+  <script src="home.js" defer></script>
   <script src="site.js" defer></script>
 </head>
-<body>
-  <a class="skip-link" href="#main">דלג לתוכן</a>
-  <header class="site-header">
-    <div class="nav-shell">
-      <a class="brand" href="index.html" aria-label="Royal Frame home">
-        <img src="assets/royal-frame-icon.png" alt="">
-        <span>Royal Frame<small>by HayotzerAI</small></span>
-      </a>
-      <nav class="nav-links" aria-label="ניווט ראשי">
-        <a href="#downloads"><span data-lang="he">הורדה</span><span data-lang="en">Download</span></a>
-        <a href="#features"><span data-lang="he">יכולות</span><span data-lang="en">Features</span></a>
-        <a href="support.html"><span data-lang="he">תמיכה</span><span data-lang="en">Support</span></a>
-        <a href="privacy.html"><span data-lang="he">פרטיות</span><span data-lang="en">Privacy</span></a>
-      </nav>
-      <button class="language-button" type="button" data-language-toggle>English</button>
+<body class="home">
+  <a class="skip-link" href="#main"><span data-lang="he">דלג לתוכן</span><span data-lang="en">Skip to content</span></a>
+  <header class="mast wrap">
+    <a class="identity" href="index.html"><img src="assets/mark.webp" width="44" height="44" alt="">Royal Frame</a>
+    <nav id="navigation">
+      <a href="#gallery"><span data-lang="he">מסגרות</span><span data-lang="en">Frames</span></a>
+      <a href="#downloads"><span data-lang="he">הורדה והתקנה</span><span data-lang="en">Get the app</span></a>
+      <a href="#features"><span data-lang="he">איך זה עובד</span><span data-lang="en">How it works</span></a>
+      <a href="assistants.html"><span data-lang="he">חיבור לצ׳אט</span><span data-lang="en">AI assistants</span></a>
+      <a href="support.html"><span data-lang="he">תמיכה</span><span data-lang="en">Support</span></a>
+    </nav>
+    <div class="tools">
+      <button class="motion" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path stroke-width="3" d="M8 5v14M16 5v14"/></svg><span class="sr"><span data-lang="he">עצירת תנועת הרקע</span><span data-lang="en">Pause background</span></span></button>
+      <button class="language-button" data-language-toggle>English</button>
+      <button class="menu" aria-expanded="false" aria-controls="navigation"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg><span class="sr"><span data-lang="he">תפריט</span><span data-lang="en">Menu</span></span></button>
     </div>
   </header>
 
   <main id="main">
-    <section class="hero">
-      <div class="content-shell hero-grid">
-        <div>
-          <p class="eyebrow"><span data-lang="he">הבית שלך, במסגרת</span><span data-lang="en">Your home, framed</span></p>
-          <h1 data-lang="he">כל המסכים הופכים לבית אחד.</h1>
-          <h1 data-lang="en">Every screen becomes part of home.</h1>
-          <p class="lead" data-lang="he">Royal Frame הופכת טאבלט, טלפון או מחשב למסגרת תמונות מחוברת — עם פלייליסטים, שליטה מרחוק והודעות משפחתיות שמגיעות לכל המסכים.</p>
-          <p class="lead" data-lang="en">Royal Frame turns a tablet, phone or PC into a connected photo frame—with playlists, remote control and family messages delivered across your screens.</p>
-          <div class="hero-actions">
-            <a class="button primary" href="#downloads"><span data-lang="he">הורדת Royal Frame</span><span data-lang="en">Download Royal Frame</span></a>
-            <a class="button" href="privacy.html"><span data-lang="he">איך אנחנו שומרים על הפרטיות</span><span data-lang="en">How privacy works</span></a>
-          </div>
-          <div class="platform-strip" aria-label="Supported platforms">
-            <span>Android · Tablet · TV</span>
-            <span>Windows · Desktop</span>
-            <span>Phone · Remote control</span>
-          </div>
-        </div>
-        <div class="hero-art">
-          <img src="assets/royal-frame-hero.png" alt="Royal Frame artwork showing framed pictures travelling between screens">
-        </div>
+    <div class="opening">
+      <div class="sky" aria-hidden="true">
+        <div class="halo"></div>
+        <svg class="ribbons" viewBox="0 0 1440 440" preserveAspectRatio="none">
+          <defs>
+            <linearGradient id="silk"><stop stop-color="#ffbe83"/><stop offset=".26" stop-color="#ff949f"/><stop offset=".57" stop-color="#a683ff"/><stop offset="1" stop-color="#f7bacf"/></linearGradient>
+          </defs>
+          <g stroke="url(#silk)" fill="none"></g>
+        </svg>
+        <div class="dust"></div>
       </div>
-    </section>
-
-    <section class="section download-section" id="downloads">
-      <div class="content-shell">
-        <div class="section-heading download-heading">
-          <p class="eyebrow"><span data-lang="he">מסך אחד. ארבע דרכים להצטרף.</span><span data-lang="en">One home. Four ways to join.</span></p>
-          <h2 data-lang="he">בחרו את המכשיר שלכם</h2>
-          <h2 data-lang="en">Choose your device</h2>
-          <p data-lang="he">Royal Frame מחברת מחשב, iPhone או iPad, טלפון וטאבלט Android וטלוויזיית Android לאותו בית. ההורדה חינם.</p>
-          <p data-lang="en">Royal Frame connects Windows, iPhone or iPad, Android phones and tablets, and Android TV to one Home. Downloading is free.</p>
-        </div>
-
-        <div class="beta-notice" role="note">
-          <span class="beta-dot" aria-hidden="true"></span>
-          <div>
-            <strong data-lang="he">Royal Frame זמינה עכשיו לכולם ב-Google Play</strong>
-            <strong data-lang="en">Royal Frame is now available to everyone on Google Play</strong>
-            <p data-lang="he">אין צורך בהזמנה. מתקינים בחינם בטלפון, בטאבלט ובטלוויזיית Android.</p>
-            <p data-lang="en">No invitation needed. Install it free on Android phones, tablets and TVs.</p>
+      <section class="showcase wrap" id="gallery">
+        <div class="copy">
+          <div class="kicker"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M10 3Q11 12 19 13Q11 14 10 23Q9 14 1 13Q9 12 10 3M19 0Q20 5 24 5Q20 6 19 11Q18 6 14 5Q18 5 19 0"/></svg><span data-lang="he">מסגרת תמונות חכמה</span><span data-lang="en">Smart photo frame</span></div>
+          <h1><span data-lang="he">הרגעים שלכם.<br><em>בכל מסך בבית.</em></span><span data-lang="en">Your moments.<br><em>On every screen.</em></span></h1>
+          <p><span data-lang="he">הפכו את הטלוויזיה, הטאבלט והמחשב למסגרת תמונות חיה. בחרו עיצוב ושלחו תמונות והודעות משפחתיות ישירות מהטלפון.</span><span data-lang="en">Turn your TV, tablet or PC into a living photo frame. Pick a style and send photos and family messages straight from your phone.</span></p>
+          <div class="cta">
+            <a class="gold" href="#downloads"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4q0 2 2 2h12q2 0 2-2v-4"/></svg><span data-lang="he">להורדה בחינם</span><span data-lang="en">Download free</span></a>
+            <a href="#features"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path fill="currentColor" stroke="none" d="M10 7.5v9l7-4.5z"/></svg><span data-lang="he">איך זה עובד?</span><span data-lang="en">How it works</span></a>
           </div>
         </div>
-
-        <div class="short-link-panel" id="short-link">
-          <img class="short-link-qr" src="assets/qr-google-play.svg" width="132" height="132" alt="QR code for Royal Frame on Google Play">
-          <div>
-            <p class="short-link-label"><span data-lang="he">Royal Frame ב-Google Play</span><span data-lang="en">Royal Frame on Google Play</span></p>
-            <a class="short-link-url" href="https://play.google.com/store/apps/details?id=net.shai7.royalframe" target="_blank" rel="noopener" dir="ltr">Google Play: Royal Frame</a>
-            <p data-lang="he">סרקו את הקוד בטלפון, או חפשו “Royal Frame” ב-Google Play. הקוד מוביל ישירות לדף האפליקציה.</p>
-            <p data-lang="en">Scan the code with your phone, or search for “Royal Frame” on Google Play. The code leads straight to the app page.</p>
+        <div class="exhibit">
+          <div class="artwork" dir="ltr">
+            <img class="landscape" fetchpriority="high" src="assets/dusk.webp" alt="">
+            <div class="clock" aria-hidden="true"><time></time><span></span></div>
+            <img class="carving" fetchpriority="high" src="assets/classic_luxury_wood.webp" alt="">
           </div>
+          <div class="picker" dir="ltr" hidden>
+            <button class="previous"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14.5 6-6 6 6 6"/></svg><span class="sr"><span data-lang="he">מסגרת קודמת</span><span data-lang="en">Previous frame</span></span></button>
+            <button class="sample" aria-pressed="true">
+              <img src="assets/dusk.webp" alt=""><img src="assets/classic_luxury_wood.webp" alt="">
+              <span class="sr"><span data-lang="he">עץ קלאסי</span><span data-lang="en">Classic wood</span></span>
+            </button>
+            <button class="sample" aria-pressed="false">
+              <img src="assets/photo-2.webp" alt=""><img src="assets/sea.webp" alt="">
+              <span class="sr"><span data-lang="he">חוף הים</span><span data-lang="en">Seaside</span></span>
+            </button>
+            <button class="sample" aria-pressed="false">
+              <img src="assets/photo-1.webp" alt=""><img src="assets/black_metal.webp" alt="">
+              <span class="sr"><span data-lang="he">מתכת שחורה</span><span data-lang="en">Black metal</span></span>
+            </button>
+            <button class="sample" aria-pressed="false">
+              <img src="assets/photo-3.webp" alt=""><img src="assets/flowers.webp" alt="">
+              <span class="sr"><span data-lang="he">פרחים</span><span data-lang="en">Flowers</span></span>
+            </button>
+            <button class="sample" aria-pressed="false">
+              <img src="assets/photo-4.webp" alt=""><img src="assets/official_wood.webp" alt="">
+              <span class="sr"><span data-lang="he">עץ מעוטר</span><span data-lang="en">Carved wood</span></span>
+            </button>
+            <button class="next"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9.5 6 6 6-6 6"/></svg><span class="sr"><span data-lang="he">מסגרת הבאה</span><span data-lang="en">Next frame</span></span></button>
+          </div>
+          <span class="sr selection" aria-live="polite"></span>
         </div>
+      </section>
 
-        <div class="download-grid">
-          <article class="download-card windows-card" id="download-windows">
-            <div class="download-card-top">
-              <div class="platform-icon" aria-hidden="true">
-                <svg viewBox="0 0 48 48"><path d="M5 8.5 21 6v16H5zm18-2.8L43 3v19H23zM5 24h16v16L5 37.5zm18 0h20v19l-20-2.8z"/></svg>
-              </div>
-              <span class="platform-kicker">Windows</span>
-            </div>
-            <h3 data-lang="he">מחשב Windows</h3>
-            <h3 data-lang="en">Windows PC</h3>
-            <p data-lang="he">התקנה מלאה למחשב: הצגת תמונות, שליטה בבית ושליחת מדיה והודעות.</p>
-            <p data-lang="en">The complete PC app for displaying photos, controlling your Home, and sending media and messages.</p>
-            <div class="download-actions">
-              <a class="button primary" href="https://github.com/Shai7net/royal-frame-windows-releases/releases/latest/download/RoyalFrameSetup.exe">
-                <span data-lang="he">הורדת המתקין</span><span data-lang="en">Download installer</span>
-              </a>
-              <a class="text-link" href="https://github.com/Shai7net/royal-frame-windows-releases/releases/latest" target="_blank" rel="noopener">
-                <span data-lang="he">פרטי הגרסה</span><span data-lang="en">Release details</span>
-              </a>
-            </div>
-            <details class="install-notes">
-              <summary><span data-lang="he">איך מתקינים?</span><span data-lang="en">How do I install it?</span></summary>
-              <ol data-lang="he"><li>הורידו ופתחו את RoyalFrameSetup.exe.</li><li>אשרו ל-Windows לבצע את ההתקנה.</li><li>פתחו את Royal Frame והתחברו או הצטרפו לבית קיים.</li></ol>
-              <ol data-lang="en"><li>Download and open RoyalFrameSetup.exe.</li><li>Allow Windows to run the installer.</li><li>Open Royal Frame and sign in or join an existing Home.</li></ol>
-            </details>
+      <section id="downloads" class="wrap">
+        <h2 class="divider"><span data-lang="he">בחרו את המכשיר שלכם</span><span data-lang="en">Choose your device</span></h2>
+        <div class="platforms">
+          <article id="download-android" class="platform android">
+            <a href="https://play.google.com/store/apps/details?id=net.shai7.royalframe" target="_blank" rel="noopener">
+              <div class="platform-mark" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="m15.2 13.4-3.6-6.2 1.8-1 3.7 6.3A21 21 0 0 1 24 11.3c2.4 0 4.7.4 6.9 1.2l3.7-6.3 1.8 1-3.6 6.2A16.5 16.5 0 0 1 40.5 27h-33a16.5 16.5 0 0 1 7.7-13.6ZM16.5 21a2 2 0 1 0 0-4 2 2 0 0 0 0 4Zm15 0a2 2 0 1 0 0-4 2 2 0 0 0 0 4ZM8 29h32v10a5 5 0 0 1-5 5H13a5 5 0 0 1-5-5Z"/></svg></div>
+              <div><h3 dir="ltr">Android</h3><small><span data-lang="he">טלפון וטאבלט</span><span data-lang="en">Phone & tablet</span></small></div>
+              <strong>Google Play<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></strong>
+            </a>
+            <a class="guide-link" href="#guide-android"><span data-lang="he">מדריך התקנה</span><span data-lang="en">Setup guide</span><span class="sr"> Android</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6q-4-3-10-2v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15"/></svg></a>
           </article>
-
-          <article class="download-card apple-card" id="download-apple">
-            <div class="download-card-top">
-              <div class="platform-icon" aria-hidden="true">
-                <svg viewBox="0 0 48 48"><path d="M31.6 7.6c2.1-2.5 5.6-4.3 8.7-4.5.4 3.5-.9 7-3 9.3-2.1 2.5-5.4 4.4-8.7 4.1-.5-3.3 1-6.7 3-8.9ZM41.4 34.7c-1.3 3-2.8 5.8-5 5.9-2.1 0-2.8-1.3-5.4-1.3-2.7 0-3.5 1.2-5.5 1.3-2.2.1-3.9-2.9-5.2-5.8-2.8-5.9-3.1-12.8-1.3-15.9 1.3-2.2 3.6-3.6 5.9-3.6 2.2 0 4.2 1.4 5.5 1.4s3.8-1.7 6.4-1.5c1.1 0 4.2.4 6.2 3.3-5.4 3-4.5 10.6.9 12.7-.6 1.5-1.4 2.7-2.1 3.5Z"/></svg>
-              </div>
-              <span class="platform-kicker">Apple · Web</span>
-            </div>
-            <h3 data-lang="he">iPhone ו-iPad</h3>
-            <h3 data-lang="en">iPhone &amp; iPad</h3>
-            <p data-lang="he">אפליקציית הווב מאפשרת שליטה ושיתוף מה-iPhone או ה-iPad. אין צורך בהורדה מ-App Store.</p>
-            <p data-lang="en">The web app lets you control and share from iPhone or iPad. No App Store download is required.</p>
-            <div class="download-actions">
-              <a class="button primary" href="https://royal-frame-remote.web.app" target="_blank" rel="noopener">
-                <span data-lang="he">פתיחת אפליקציית הווב</span><span data-lang="en">Open the web app</span>
-              </a>
-            </div>
-            <!-- Visible, not folded away: on an iPhone this is the install, there is no button for it.
-                 iOS 26 moved Share behind the address bar's "⋯", so both routes are named. -->
-            <div class="ios-guide">
+          <article id="download-tv" class="platform tv">
+            <a href="https://play.google.com/store/apps/details?id=net.shai7.royalframe" target="_blank" rel="noopener">
+              <div class="platform-mark" aria-hidden="true"><svg viewBox="0 0 48 48"><rect x="3" y="7" rx="4" width="42" height="29"/><path d="M16 42h16M24 36v5"/></svg></div>
+              <div><h3 dir="ltr">Android TV</h3><small><span data-lang="he">טלוויזיה וסטרימר</span><span data-lang="en">TV & streamer</span></small></div>
+              <strong>Google Play<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></strong>
+            </a>
+            <a class="guide-link" href="#guide-tv"><span data-lang="he">מדריך התקנה</span><span data-lang="en">Setup guide</span><span class="sr"> Android TV</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6q-4-3-10-2v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15"/></svg></a>
+          </article>
+          <article id="download-apple" class="platform apple">
+            <a href="https://royal-frame-remote.web.app" target="_blank" rel="noopener">
+              <div class="platform-mark" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M34 2c.2 4-3.3 10.3-9.8 10.5C24 8.2 27.7 2.9 34 2Zm6 16c-7 4.3-6.5 13.1 1.4 16-1 3.2-5.8 12-10.1 12-2.8 0-4.4-1.8-7.6-1.8s-5.3 1.9-7.6 1.9C11.4 46 5 34.6 5 25.4 5 17.9 10.5 13 16 13c3.2 0 5.6 2.1 7.9 2.1 2.1 0 5.5-2.4 9-2.4 3.1 0 5.9 1.7 7.1 5.3Z"/></svg></div>
+              <div><h3 dir="ltr">iPhone & iPad</h3><small><span data-lang="he">שלט בדפדפן Safari</span><span data-lang="en">Safari remote</span></small></div>
+              <strong><span data-lang="he">פתיחת השלט</span><span data-lang="en">Open web app</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></strong>
+            </a>
+            <a class="guide-link" href="#guide-apple"><span data-lang="he">מדריך התקנה</span><span data-lang="en">Setup guide</span><span class="sr"> iPhone & iPad</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6q-4-3-10-2v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15"/></svg></a>
+          </article>
+          <article id="download-windows" class="platform windows">
+            <a href="https://github.com/Shai7net/royal-frame-windows-releases/releases/latest/download/RoyalFrameSetup.exe">
+              <div class="platform-mark" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M5 8.5 21 6v16H5zm18-2.8L43 3v19H23zM5 24h16v16L5 37.5zm18 0h20v19l-20-2.8z"/></svg></div>
+              <div><h3 dir="ltr">Windows</h3><small><span data-lang="he">מחשב נייד ונייח</span><span data-lang="en">Laptop & desktop</span></small></div>
+              <strong><span data-lang="he">הורדה למחשב</span><span data-lang="en">Download .exe</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4q0 2 2 2h12q2 0 2-2v-4"/></svg></strong>
+            </a>
+            <a class="guide-link" href="#guide-windows"><span data-lang="he">מדריך התקנה</span><span data-lang="en">Setup guide</span><span class="sr"> Windows</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6q-4-3-10-2v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15"/></svg></a>
+          </article>
+        </div>
+        <details id="short-link">
+          <summary><span data-lang="he">סריקת קוד להתקנה מ־Google Play</span><span data-lang="en">Scan a QR code for Google Play</span></summary>
+          <a href="https://play.google.com/store/apps/details?id=net.shai7.royalframe" target="_blank" rel="noopener"><img src="assets/qr-google-play.svg" width="144" height="144" loading="lazy" alt="Royal Frame on Google Play"></a>
+        </details>
+        <section class="guide" id="guide-android" aria-labelledby="title-android">
+          <a href="#download-android" class="close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M5 19 19 5"/></svg><span class="sr"><span data-lang="he">סגירה</span><span data-lang="en">Close</span></span></a>
+          <h3 id="title-android"><span data-lang="he">התקנה</span><span data-lang="en">Installation</span> · <bdi>Android</bdi></h3>
+          <ol><li><span data-lang="he">פתחו את Royal Frame ב־Google Play ולחצו על ״התקנה״.</span><span data-lang="en">Open Royal Frame on Google Play and tap Install.</span></li>
+            <li><span data-lang="he">בטלפון המשיכו כשלט והתחברו עם Google. בטאבלט שמיועד להצגת תמונות בחרו במצב מסגרת.</span><span data-lang="en">Use your phone as a remote and sign in with Google. To display photos on a tablet, choose frame mode.</span></li>
+            <li><span data-lang="he">סרקו בטלפון את קוד ה־QR שבמסגרת. כדי להוסיף עוד מסך פתחו ״מכשירים״ ובחרו ״סריקת מסך חדש״.</span><span data-lang="en">Scan the QR code on the frame with your phone. For another screen, open Devices and choose “Scan a new screen”.</span></li></ol>
+          <a class="gold" href="https://play.google.com/store/apps/details?id=net.shai7.royalframe" target="_blank" rel="noopener">Google Play<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+        </section>
+        <section class="guide" id="guide-tv" aria-labelledby="title-tv">
+          <a href="#download-tv" class="close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M5 19 19 5"/></svg><span class="sr"><span data-lang="he">סגירה</span><span data-lang="en">Close</span></span></a>
+          <h3 id="title-tv"><span data-lang="he">התקנה</span><span data-lang="en">Installation</span> · <bdi>Android TV</bdi></h3>
+          <img class="tv-logo" src="assets/tv.webp" alt="">
+          <ol><li><span data-lang="he">בטלוויזיה חפשו Royal Frame ב־Google Play. להתקנה מרחוק פתחו את הקישור בטלפון עם אותו חשבון Google שמחובר לטלוויזיה.</span><span data-lang="en">Search Google Play on your TV for Royal Frame. To install remotely, open the link on your phone with the same Google account as the TV.</span></li>
+            <li><span data-lang="he">לחצו על החץ ליד ״התקנה״ ובחרו את הטלוויזיה. השאירו אותה מחוברת לאינטרנט עד שההתקנה תסתיים.</span><span data-lang="en">On the phone, tap the arrow beside Install and choose the TV. Keep it online while installation finishes.</span></li>
+            <li><span data-lang="he">פתחו את האפליקציה בטלוויזיה, בחרו שפה ותנו למסגרת שם כמו ״סלון״.</span><span data-lang="en">Open the TV app, choose your language and name the frame, for example “Living room”.</span></li>
+            <li><span data-lang="he">סרקו בטלפון את קוד ה־QR שעל המסך. המשיכו לשלב ההרשאות ובחרו אם לאפשר הצגת הודעות מעל אפליקציות אחרות.</span><span data-lang="en">Scan the on-screen QR code with your phone. Continue to permissions and choose whether to show messages over other apps.</span></li></ol><p class="account-tip" data-lang="he"><strong>הטלוויזיה לא מופיעה?</strong> ודאו שב-Google Play בטלוויזיה ובטלפון נבחר בדיוק אותו חשבון Google.</p>
+              <p class="account-tip" data-lang="en"><strong>TV not listed?</strong> Check that Google Play on the TV and phone uses exactly the same Google account.</p>
+              <p class="account-tip" data-lang="he"><strong>האפליקציה לא מופיעה בטלוויזיה?</strong> ההתקנה מרחוק לא תמיד מופיעה מיד. הפעילו מחדש את הסטרימר, ואז חפשו את Royal Frame תחת “כל האפליקציות”.</p>
+              <p class="account-tip" data-lang="en"><strong>App not showing on the TV?</strong> A remote install doesn't always appear right away. Restart the streamer, then look for Royal Frame under “All apps.”</p>
+          <a class="gold" href="https://play.google.com/store/apps/details?id=net.shai7.royalframe" target="_blank" rel="noopener">Google Play<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+        </section>
+        <section class="guide" id="guide-apple" aria-labelledby="title-apple">
+          <a href="#download-apple" class="close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M5 19 19 5"/></svg><span class="sr"><span data-lang="he">סגירה</span><span data-lang="en">Close</span></span></a>
+          <h3 id="title-apple"><span data-lang="he">התקנה</span><span data-lang="en">Installation</span> · <bdi>iPhone & iPad</bdi></h3>
+          <div class="ios-guide">
               <p class="ios-guide-title"><span data-lang="he">הוספה למסך הבית, לפני ההתחברות</span><span data-lang="en">Add it to your Home Screen, before you sign in</span></p>
               <ol class="ios-steps">
                 <li>
@@ -154,7 +177,7 @@
                 </li>
                 <li>
                   <div class="ios-art" aria-hidden="true">
-                    <img class="ios-icon" src="assets/royal-frame-icon.png" alt="">
+                    <img class="ios-icon" src="assets/mark.webp" alt="">
                     <span class="ios-icon-name">Royal Frame</span>
                   </div>
                   <p data-lang="he">פתחו את Royal Frame ממסך הבית והתחברו שם. ל-Safari ולאפליקציה שבמסך הבית יש התחברות נפרדת.</p>
@@ -162,123 +185,56 @@
                 </li>
               </ol>
             </div>
-          </article>
+          <a class="gold" href="https://royal-frame-remote.web.app" target="_blank" rel="noopener"><span data-lang="he">פתיחת השלט</span><span data-lang="en">Open web app</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+        </section>
+        <section class="guide" id="guide-windows" aria-labelledby="title-windows">
+          <a href="#download-windows" class="close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M5 19 19 5"/></svg><span class="sr"><span data-lang="he">סגירה</span><span data-lang="en">Close</span></span></a>
+          <h3 id="title-windows"><span data-lang="he">התקנה</span><span data-lang="en">Installation</span> · <bdi>Windows</bdi></h3>
+          <ol><li><span data-lang="he">הורידו ופתחו את <bdi>RoyalFrameSetup.exe</bdi>.</span><span data-lang="en">Download and open RoyalFrameSetup.exe.</span></li>
+            <li><span data-lang="he">השלימו את ההתקנה ופתחו את Royal Frame במחשב.</span><span data-lang="en">Follow the installer and open Royal Frame on your computer.</span></li>
+            <li><span data-lang="he">התחברו או הצטרפו לבית קיים כדי להציג תמונות ולשלוח הודעות למסכים.</span><span data-lang="en">Sign in or join an existing Home to display photos and send messages to your screens.</span></li></ol><a href="https://github.com/Shai7net/royal-frame-windows-releases/releases/latest" target="_blank" rel="noopener"><span data-lang="he">פרטי הגרסה</span><span data-lang="en">Release notes</span></a>
+          <a class="gold" href="https://github.com/Shai7net/royal-frame-windows-releases/releases/latest/download/RoyalFrameSetup.exe"><span data-lang="he">הורדה למחשב</span><span data-lang="en">Download .exe</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4q0 2 2 2h12q2 0 2-2v-4"/></svg></a>
+        </section>
+      </section>
+    </div>
 
-          <article class="download-card android-card" id="download-android">
-            <div class="download-card-top">
-              <div class="platform-icon" aria-hidden="true">
-                <svg viewBox="0 0 48 48"><path d="m15.2 13.4-3.6-6.2 1.8-1 3.7 6.3A21 21 0 0 1 24 11.3c2.4 0 4.7.4 6.9 1.2l3.7-6.3 1.8 1-3.6 6.2A16.5 16.5 0 0 1 40.5 27h-33a16.5 16.5 0 0 1 7.7-13.6ZM16.5 21a2 2 0 1 0 0-4 2 2 0 0 0 0 4Zm15 0a2 2 0 1 0 0-4 2 2 0 0 0 0 4ZM8 29h32v10a5 5 0 0 1-5 5H13a5 5 0 0 1-5-5Z"/></svg>
-              </div>
-              <span class="platform-kicker">Android</span>
-            </div>
-            <h3 data-lang="he">טלפון וטאבלט Android</h3>
-            <h3 data-lang="en">Android phone &amp; tablet</h3>
-            <p data-lang="he">התקינו דרך Google Play והשתמשו במכשיר כבקר, כמסגרת תמונות או בשניהם.</p>
-            <p data-lang="en">Install from Google Play and use the device as a controller, a photo frame, or both.</p>
-            <div class="download-actions">
-              <a class="button primary" href="https://play.google.com/store/apps/details?id=net.shai7.royalframe" target="_blank" rel="noopener">
-                <span data-lang="he">התקנה מ-Google Play</span><span data-lang="en">Get it on Google Play</span>
-              </a>
-            </div>
-            <details class="install-notes">
-              <summary><span data-lang="he">שלבי ההתקנה</span><span data-lang="en">Installation steps</span></summary>
-              <ol data-lang="he"><li>לחצו “התקנה מ-Google Play”, או חפשו “Royal Frame” באפליקציית Google Play.</li><li>לחצו “התקנה”.</li><li>פתחו את Royal Frame.</li></ol>
-              <ol data-lang="en"><li>Select “Get it on Google Play”, or search for “Royal Frame” in the Google Play app.</li><li>Tap Install.</li><li>Open Royal Frame.</li></ol>
-            </details>
-            <details class="install-notes">
-              <summary><span data-lang="he">הגדרה ראשונה בטלפון</span><span data-lang="en">First setup on the phone</span></summary>
-              <ol data-lang="he"><li>פתחו את Royal Frame והתחברו עם Google.</li><li>לחצו “חיבור עכשיו” וסרקו את קוד ה-QR שמוצג על המסגרת. אפשר גם ללחוץ “אעשה זאת מאוחר יותר” ולחבר אחר כך.</li><li>מסגרת נוספת בבית? בלשונית “מכשירים” לחצו “סריקת מסך חדש”.</li></ol>
-              <ol data-lang="en"><li>Open Royal Frame and sign in with Google.</li><li>Tap “Connect now” and scan the QR code shown on the frame. You can also tap “I will do this later” and connect afterwards.</li><li>Another frame at home? In the “Devices” tab, tap “Scan a new screen”.</li></ol>
-            </details>
-          </article>
-
-          <article class="download-card tv-card" id="download-tv">
-            <div class="download-card-top">
-              <div class="platform-icon platform-wordmark" aria-hidden="true">
-                <img src="assets/android-tv-wordmark.png" alt="">
-              </div>
-              <span class="platform-kicker">Android TV</span>
-            </div>
-            <h3 data-lang="he">טלוויזיה וסטרימר Android TV</h3>
-            <h3 data-lang="en">Android TV &amp; streamer</h3>
-            <p data-lang="he">חפשו “Royal Frame” ב-Google Play בטלוויזיה, או התקינו מרחוק מהטלפון או מהמחשב, בלי להקליד בשלט.</p>
-            <p data-lang="en">Search for “Royal Frame” in Google Play on the TV, or install it remotely from a phone or computer, with no typing on the remote.</p>
-            <div class="download-actions">
-              <a class="button primary" href="https://play.google.com/store/apps/details?id=net.shai7.royalframe" target="_blank" rel="noopener">
-                <span data-lang="he">התקנה על הטלוויזיה</span><span data-lang="en">Install on your TV</span>
-              </a>
-            </div>
-            <details class="install-notes tv-notes" open>
-              <summary><span data-lang="he">הדרך הקלה לטלוויזיה</span><span data-lang="en">The easy TV method</span></summary>
-              <ol data-lang="he"><li>בטלפון או במחשב, התחברו לאותו חשבון Google שמחובר לטלוויזיה.</li><li>לחצו “התקנה על הטלוויזיה”.</li><li>ב-Google Play לחצו על החץ ליד “התקנה” ובחרו את הטלוויזיה.</li><li>השאירו את הטלוויזיה מחוברת לאינטרנט; ההתקנה תתחיל מרחוק.</li></ol>
-              <ol data-lang="en"><li>On a phone or computer, sign in to the same Google account used on the TV.</li><li>Select “Install on your TV”.</li><li>In Google Play, select the arrow next to Install and choose the TV.</li><li>Keep the TV online; installation will begin remotely.</li></ol>
-              <p class="account-tip" data-lang="he"><strong>הטלוויזיה לא מופיעה?</strong> ודאו שב-Google Play בטלוויזיה ובטלפון נבחר בדיוק אותו חשבון Google.</p>
-              <p class="account-tip" data-lang="en"><strong>TV not listed?</strong> Check that Google Play on the TV and phone uses exactly the same Google account.</p>
-              <p class="account-tip" data-lang="he"><strong>האפליקציה לא מופיעה בטלוויזיה?</strong> ההתקנה מרחוק לא תמיד מופיעה מיד. הפעילו מחדש את הסטרימר, ואז חפשו את Royal Frame תחת “כל האפליקציות”.</p>
-              <p class="account-tip" data-lang="en"><strong>App not showing on the TV?</strong> A remote install doesn't always appear right away. Restart the streamer, then look for Royal Frame under “All apps.”</p>
-            </details>
-            <details class="install-notes">
-              <summary><span data-lang="he">הגדרה ראשונה בטלוויזיה</span><span data-lang="en">First setup on the TV</span></summary>
-              <ol data-lang="he"><li>פתחו את Royal Frame, בחרו שפה ולחצו “בואו נתחיל”.</li><li>אשרו את ההרשאות. הטלוויזיה הופכת למסגרת לבד.</li><li>במסך “חיבור לבית שלכם” לחצו “חיבור עכשיו”, או “אעשה זאת מאוחר יותר” כדי לחבר אחר כך.</li><li>תנו למסגרת שם, למשל “סלון”, ולחצו “הבא”.</li><li>סרקו בטלפון את קוד ה-QR שעל המסך. המסגרת מתחברת וממשיכה לבד.</li></ol>
-              <ol data-lang="en"><li>Open Royal Frame, choose a language and select “Begin”.</li><li>Allow the permissions. The TV becomes a frame by itself.</li><li>On “Connect it to your Home”, select “Connect now”, or “I will do this later” to connect afterwards.</li><li>Give the frame a name, such as “Living room”, and select “Next”.</li><li>Scan the QR code on the screen with your phone. The frame connects and carries on by itself.</li></ol>
-            </details>
-          </article>
-        </div>
-
-        <p class="android-one-app" data-lang="he"><strong>חשוב:</strong> גרסת Android וגרסת Android TV הן אותה אפליקציה מאובטחת מ-Google Play. הצגנו אותן בנפרד כדי לתת לכל מכשיר הוראות התקנה פשוטות ומתאימות.</p>
-        <p class="android-one-app" data-lang="en"><strong>Good to know:</strong> Android and Android TV use the same secure Google Play app. They are shown separately here so each device gets the right installation instructions.</p>
+    <section class="wrap walkthrough" id="features">
+      <div>
+        <h2><span data-lang="he">איך זה עובד?</span><span data-lang="en">How it works</span></h2>
+        <details open name="tour">
+          <summary><span data-lang="he">מחברים את המסך לטלפון</span><span data-lang="en">Pair a screen with your phone</span></summary>
+          <p><span data-lang="he">פתחו את האפליקציה בטלוויזיה או בטאבלט וסרקו את הקוד בטלפון. עכשיו תוכלו לבחור מסגרת, להוסיף שעון ומזג אוויר ולשלוט בתצוגה מרחוק.</span><span data-lang="en">Open the app on your TV or tablet and scan the code with your phone. Pick a frame, add a clock and weather widget, and control the display remotely.</span></p>
+        </details>
+        <details name="tour">
+          <summary><span data-lang="he">שולחים תמונה או אלבום</span><span data-lang="en">Share photos and albums</span></summary>
+          <p><span data-lang="he">בחרו תמונות בטלפון וסמנו את המסכים שיקבלו אותן. אפשר להציג תמונה מיד או להוסיף אותה לרשימת התמונות המתחלפות.</span><span data-lang="en">Choose photos on your phone and select the screens to share with. Show a photo right away or add it to the slideshow.</span></p>
+        </details>
+        <details name="tour">
+          <summary><span data-lang="he">משאירים הודעה למשפחה</span><span data-lang="en">Leave a family message</span></summary>
+          <p><span data-lang="he">כתבו הודעה ובחרו למי לשלוח אותה. אפשר לתזמן אותה לשעה נוחה ולראות כשמישהו מאשר קריאה על המסך.</span><span data-lang="en">Write a message and choose the screens it goes to. Schedule it for later and see when someone confirms reading it on their screen.</span></p>
+        </details>
+      </div>
+      <div class="screens">
+        <img src="assets/tablet-01-home.webp" loading="lazy" alt="Royal Frame · Settings">
+        <img src="assets/tablet-02-frame.webp" loading="lazy" hidden alt="Royal Frame · Photo slideshow">
+        <img src="assets/tablet-04-open-message.webp" loading="lazy" hidden alt="Royal Frame · Dinner invitation">
       </div>
     </section>
-
-    <section class="section alt" id="features">
-      <div class="content-shell">
-        <div class="section-heading">
-          <p class="eyebrow"><span data-lang="he">יותר משומר מסך</span><span data-lang="en">More than a screensaver</span></p>
-          <h2 data-lang="he">המסגרת שמחברת את המשפחה</h2>
-          <h2 data-lang="en">The frame that connects the family</h2>
-          <p data-lang="he">אותה חוויה בטאבלט שעל הקיר, בטלפון שביד ובמחשב בבית.</p>
-          <p data-lang="en">One experience across the wall tablet, the phone in your hand and the PC at home.</p>
-        </div>
-        <div class="card-grid">
-          <article class="card"><div class="card-icon">▣</div><h3 data-lang="he">מסגרות ופלייליסטים</h3><h3 data-lang="en">Frames and playlists</h3><p data-lang="he">בחרו מסגרת, סדרו את התמונות וקבעו איך הבית שלכם נראה.</p><p data-lang="en">Choose a frame, arrange your media and decide how your home looks.</p></article>
-          <article class="card"><div class="card-icon">↗</div><h3 data-lang="he">שיתוף דרך Google Drive</h3><h3 data-lang="en">Sharing through Google Drive</h3><p data-lang="he">המדיה עוברת דרך חשבון Drive של המשתמש, ולא דרך שרת תמונות בבעלותנו.</p><p data-lang="en">Media travels through the user's Drive account, not through an image server owned by us.</p></article>
-          <article class="card"><div class="card-icon">✉</div><h3 data-lang="he">הודעות משפחתיות</h3><h3 data-lang="en">Family messages</h3><p data-lang="he">שלחו מגילה, פתק או מכתב וקבלו אישור כשהמסך הציג את ההודעה.</p><p data-lang="en">Send a scroll, note or letter and see when a screen has displayed it.</p></article>
-          <article class="card"><div class="card-icon">⌁</div><h3 data-lang="he">שליטה מרחוק</h3><h3 data-lang="en">Remote control</h3><p data-lang="he">שנו מסגרת, תוכן והגדרות מהטלפון או מהמחשב.</p><p data-lang="en">Change the frame, content and settings from a phone or PC.</p></article>
-          <article class="card"><div class="card-icon">☼</div><h3 data-lang="he">וידג׳טים לבית</h3><h3 data-lang="en">Home widgets</h3><p data-lang="he">שעה, מזג אוויר ומידע שימושי בלי לוותר על התמונה.</p><p data-lang="en">Time, optional weather and useful information without hiding the picture.</p></article>
-          <article class="card"><div class="card-icon">◇</div><h3 data-lang="he">Android ו־Windows יחד</h3><h3 data-lang="en">Android and Windows together</h3><p data-lang="he">המסכים חולקים בית, פלייליסטים והודעות בין הפלטפורמות.</p><p data-lang="en">Screens share a Home, playlists and messages across platforms.</p></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="content-shell split-panel">
-        <div class="statement">
-          <p class="eyebrow"><span data-lang="he">פרטיות שניתנת להבנה</span><span data-lang="en">Privacy you can understand</span></p>
-          <h2 data-lang="he">התמונות המלאות לא נשמרות אצלנו.</h2>
-          <h2 data-lang="en">We do not host your full-size photos.</h2>
-          <p data-lang="he">כשמשתפים מרחוק, הקבצים עוברים דרך Google Drive של המשתמש. אנחנו שומרים את פרטי הסנכרון ותמונות תצוגה קטנות הדרושים להפעלת המסגרת.</p>
-          <p data-lang="en">When sharing remotely, files travel through the user's Google Drive. We store the synchronization details and small previews needed to operate the frame.</p>
-          <a class="button" href="privacy.html"><span data-lang="he">למדיניות המלאה</span><span data-lang="en">Read the full policy</span></a>
-        </div>
-        <div class="statement">
-          <p class="eyebrow"><span data-lang="he">צריכים עזרה?</span><span data-lang="en">Need a hand?</span></p>
-          <h2 data-lang="he">מקום אחד לכל בקשת תמיכה.</h2>
-          <h2 data-lang="en">One place for every support request.</h2>
-          <p data-lang="he">צימוד מסך, שיתוף מדיה, הודעות או בעיה ב־Windows — מרכז התמיכה כולל תשובות ודרך ישירה ליצור קשר.</p>
-          <p data-lang="en">Pairing, media sharing, messages or a Windows issue—the support center includes answers and a direct contact route.</p>
-          <a class="button primary" href="support.html"><span data-lang="he">פתיחת מרכז התמיכה</span><span data-lang="en">Open support center</span></a>
-        </div>
-      </div>
-    </section>
+    <aside class="wrap privacy">
+      <strong><span data-lang="he">איפה נשמרות התמונות?</span><span data-lang="en">Where are your photos stored?</span></strong>
+      <p><span data-lang="he">שיתוף מרחוק מתבצע דרך חשבון Google Drive שלכם. אצלנו נשמרים פרטי סנכרון ותמונות תצוגה מקדימה קטנות.</span><span data-lang="en">Remote sharing uses your Google Drive account. We keep sync details and small previews.</span></p>
+      <a href="privacy.html"><span data-lang="he">מדיניות הפרטיות</span><span data-lang="en">Privacy policy</span></a>
+    </aside>
   </main>
 
   <footer class="site-footer">
-    <div class="content-shell footer-grid">
-      <div><h3>Royal Frame</h3><p class="muted" data-lang="he">פותחה ומופעלת על ידי Shai Tiri ומופצת תחת המותג HayotzerAI.</p><p class="muted" data-lang="en">Developed and operated by Shai Tiri and distributed under the HayotzerAI brand.</p></div>
-      <div><h3 data-lang="he">עזרה</h3><h3 data-lang="en">Help</h3><a href="support.html">Support / תמיכה</a><a href="delete-account.html">Account deletion / מחיקת חשבון</a><a href="mailto:royalframe.net@gmail.com">royalframe.net@gmail.com</a></div>
-      <div><h3 data-lang="he">משפטי</h3><h3 data-lang="en">Legal</h3><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a></div>
+    <div class="wrap bottom">
+      <span dir="ltr">© <span data-year>2026</span> Royal Frame · Shai Tiri · HayotzerAI</span>
+      <a href="support.html"><span data-lang="he">מרכז התמיכה</span><span data-lang="en">Support center</span></a>
+      <a href="delete-account.html"><span data-lang="he">מחיקת חשבון</span><span data-lang="en">Account deletion</span></a>
+      <a href="terms.html"><span data-lang="he">תנאי שימוש</span><span data-lang="en">Terms</span></a>
+      <a href="mailto:royalframe.net@gmail.com">royalframe.net@gmail.com</a>
     </div>
-    <div class="content-shell footer-note">© <span data-year>2026</span> Shai Tiri · HayotzerAI is a brand name.</div>
   </footer>
 </body>
 </html>
