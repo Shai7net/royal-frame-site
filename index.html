@@ -9,17 +9,18 @@
   <meta property="og:description" content="Your photos, your screens, one connected frame.">
   <meta property="og:image" content="https://shai7net.github.io/royal-frame-site/assets/dusk.webp">
   <title>Royal Frame — המסגרת המשפחתית החכמה</title>
-  <link rel="icon" href="assets/mark.webp">
+  <link rel="icon" href="assets/royal-mark.webp">
   <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="home.css">
+  <link rel="stylesheet" href="home.css?v=3">
   <link rel="preload" href="assets/Heebo.ttf" as="font" type="font/ttf" crossorigin>
   <script src="home.js" defer></script>
+  <script src="message-demo.js?v=2" defer></script>
   <script src="site.js" defer></script>
 </head>
 <body class="home">
   <a class="skip-link" href="#main"><span data-lang="he">דלג לתוכן</span><span data-lang="en">Skip to content</span></a>
   <header class="mast wrap">
-    <a class="identity" href="index.html"><img src="assets/mark.webp" width="44" height="44" alt="">Royal Frame</a>
+    <a class="identity" href="index.html"><img src="assets/royal-mark.webp" width="44" height="44" alt="">Royal Frame</a>
     <nav id="navigation">
       <a href="#gallery"><span data-lang="he">מסגרות</span><span data-lang="en">Frames</span></a>
       <a href="#downloads"><span data-lang="he">הורדה והתקנה</span><span data-lang="en">Get the app</span></a>
@@ -177,7 +178,7 @@
                 </li>
                 <li>
                   <div class="ios-art" aria-hidden="true">
-                    <img class="ios-icon" src="assets/mark.webp" alt="">
+                    <img class="ios-icon" src="assets/royal-mark.webp" alt="">
                     <span class="ios-icon-name">Royal Frame</span>
                   </div>
                   <p data-lang="he">פתחו את Royal Frame ממסך הבית והתחברו שם. ל-Safari ולאפליקציה שבמסך הבית יש התחברות נפרדת.</p>
@@ -198,6 +199,57 @@
       </section>
     </div>
 
+    <section class="wrap message-demo" aria-labelledby="demo-title" data-step="0">
+      <div class="demo-heading">
+        <div>
+          <p class="kicker"><span data-lang="he">קרובים, גם ממסך אחר</span><span data-lang="en">A little closer, from any screen</span></p>
+          <h2 id="demo-title"><span data-lang="he">הודעה קטנה. רגע של חיבור.</span><span data-lang="en">A small message. A shared moment.</span></h2>
+          <p><span data-lang="he">מהטלפון שלכם אל המסך בבית, ועד לאישור הקריאה.</span><span data-lang="en">From your phone to the screen at home, all the way to a read receipt.</span></p>
+        </div>
+        <span class="demo-label"><span data-lang="he">הדגמה</span><span data-lang="en">Demo</span></span>
+      </div>
+      <div class="message-stage" aria-hidden="true" dir="ltr">
+        <div class="demo-phone">
+          <div class="phone-camera"></div>
+          <div class="phone-brand"><img src="assets/royal-mark.webp" alt="" width="26" height="26">Royal Frame</div>
+          <div class="phone-target"><span data-lang="he">אל הסלון</span><span data-lang="en">To the living room</span></div>
+          <div class="phone-note"><span data-lang="he">ארוחת ערב ב־19:00<br>מחכים לכם ♡</span><span data-lang="en">Dinner at 7<br>See you there ♡</span></div>
+          <div class="phone-send"><span data-lang="he">שליחה</span><span data-lang="en">Send</span> <span>↗</span></div>
+          <div class="phone-receipt">✓✓ <span data-lang="he">נקראה</span><span data-lang="en">Read</span></div>
+        </div>
+        <div class="delivery-path"><i></i><i></i><i></i><i></i><i></i></div>
+        <img class="travelling-scroll" src="assets/scroll-closed.webp" alt="" loading="lazy">
+        <div class="demo-display">
+          <img class="demo-photo" src="assets/dusk.webp" alt="" loading="lazy">
+          <img class="demo-border" src="assets/classic_luxury_wood.webp" alt="" loading="lazy">
+          <div class="display-label"><span data-lang="he">סלון</span><span data-lang="en">Living room</span></div>
+          <div class="closed-message">
+            <img src="assets/scroll-closed.webp" alt="" loading="lazy">
+            <span><span data-lang="he">הודעה חדשה ♡</span><span data-lang="en">A new message ♡</span></span>
+          </div>
+          <div class="open-message">
+            <img src="assets/scroll-open.webp" alt="" loading="lazy">
+            <div class="letter">
+              <small><span data-lang="he">למשפחה שלי</span><span data-lang="en">To my family</span></small>
+              <strong><span data-lang="he">ארוחת ערב<br>ב־19:00</span><span data-lang="en">Dinner<br>at 7</span></strong>
+              <span><span data-lang="he">מחכים לכם ♡</span><span data-lang="en">See you there ♡</span></span>
+              <div class="read-button"><span data-lang="he">אישור קריאה</span><span data-lang="en">Mark as read</span></div>
+            </div>
+          </div>
+          <div class="read-confirmation">✓ <span data-lang="he">הקריאה אושרה</span><span data-lang="en">Marked as read</span></div>
+        </div>
+      </div>
+      <div class="demo-controls" hidden>
+        <p class="demo-status" role="status"></p>
+        <div>
+          <button class="demo-play" type="button"><span data-lang="he">הפעלת ההדגמה</span><span data-lang="en">Play demo</span></button>
+          <button class="demo-next" type="button"><span data-lang="he">לשלב הבא</span><span data-lang="en">Next step</span></button>
+        </div>
+      </div>
+      <ol class="demo-steps">
+        <li><span data-lang="he">כותבים</span><span data-lang="en">Compose</span></li><li><span data-lang="he">שולחים</span><span data-lang="en">Send</span></li><li><span data-lang="he">הודעה מגיעה</span><span data-lang="en">Arrives</span></li><li><span data-lang="he">פותחים</span><span data-lang="en">Open</span></li><li><span data-lang="he">מאשרים</span><span data-lang="en">Read</span></li><li><span data-lang="he">חוזרים לתמונות</span><span data-lang="en">Back to photos</span></li>
+      </ol>
+    </section>
     <section class="wrap walkthrough" id="features">
       <div>
         <h2><span data-lang="he">איך זה עובד?</span><span data-lang="en">How it works</span></h2>
@@ -218,6 +270,19 @@
         <img src="assets/tablet-01-home.webp" loading="lazy" alt="Royal Frame · Settings">
         <img src="assets/tablet-02-frame.webp" loading="lazy" hidden alt="Royal Frame · Photo slideshow">
         <img src="assets/tablet-04-open-message.webp" loading="lazy" hidden alt="Royal Frame · Dinner invitation">
+      </div>
+    </section>
+    <section class="wrap chat-section" aria-labelledby="chat-title">
+      <div class="chat-copy">
+        <p class="kicker">Royal Frame × ChatGPT × Claude</p>
+        <h2 id="chat-title"><span data-lang="he">גם הצ׳אט מחובר לבית.</span><span data-lang="en">Your chat is part of home, too.</span></h2>
+        <p><span data-lang="he">Royal Frame אושרה בספריות של ChatGPT ושל Claude. חברו את החשבון ובקשו לשלוח הודעות למסכים, לתזמן תזכורות ולבדוק הודעות ששלחתם.</span><span data-lang="en">Royal Frame is approved in the ChatGPT and Claude directories. Connect your account to send messages to your screens, schedule reminders and check messages you sent.</span></p>
+        <a class="gold" href="assistants.html"><span data-lang="he">איך מחברים את הצ׳אט?</span><span data-lang="en">Connect your chat</span> ↗</a>
+      </div>
+      <div class="chat-example">
+        <div class="chat-services"><span>ChatGPT</span><span>Claude</span></div>
+        <div class="chat-bubble"><span data-lang="he">״שלח למסך בסלון שארוחת הערב מוכנה״</span><span data-lang="en">“Tell the living-room screen that dinner is ready.”</span></div>
+        <div class="chat-preview"><img src="assets/royal-mark.webp" alt="" width="36" height="36"><div><strong>Royal Frame</strong><p><span data-lang="he">בוחרים מסך · בודקים תצוגה מקדימה · מאשרים שליחה</span><span data-lang="en">Choose a screen · Preview · Confirm sending</span></p></div></div>
       </div>
     </section>
     <aside class="wrap privacy">

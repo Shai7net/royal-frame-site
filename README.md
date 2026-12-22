@@ -51,6 +51,12 @@ sample collection on Unsplash, in file-number order
 The walkthrough uses the 2026-12-21 Android tablet screenshots with sample data.
 Heebo is served locally under the [SIL Open Font License](assets/Heebo-OFL.txt).
 
+The owner-supplied gold icon is `assets/royal-mark.webp`. The message walkthrough uses
+Android's original open and closed scroll artwork. It runs locally, once when visible,
+with pause, replay and manual steps. Reduced-motion preferences disable automatic playback.
+The chat directory approvals are based on the owner's confirmation on December 22, 2026.
+The site links to the connection guide until exact directory listing URLs are available.
+
 ## Public contact
 
 Royal Frame is developed and operated by Shai Tiri and distributed under the HayotzerAI brand.
