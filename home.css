@@ -1,4 +1,16 @@
 /* The message walkthrough uses the app's actual closed and open scroll artwork. */
+.chat-support { display: flex; justify-content: center; margin-bottom: 28px; }
+.chat-support a { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 12px; padding: 12px 22px; border: 1px solid #ffffff24; background: #ffffff08; border-radius: 30px; transition: border-color .2s, background .2s; }
+.chat-support a:hover { border-color: #ffd29899; background: #ffffff12; }
+.chat-brand { display: inline-flex; align-items: center; gap: 9px; font-weight: 600; }
+.chat-brand img { width: 25px; height: 25px; }
+.openai-logo { filter: invert(1); }
+.chat-support-label, .chat-support-and { color: var(--muted); font-size: 14px; }
+@media (max-width: 400px) {
+  .chat-support a { padding: 10px 13px; gap: 8px; font-size: 14px; }
+  .chat-brand { gap: 5px; }
+  .chat-brand img { width: 21px; height: 21px; }
+}
 .message-demo { margin-top: 70px; }
 .chat-section { display: grid; grid-template-columns: 1fr 1fr; gap: 7%; align-items: center; margin-bottom: 90px; }
 .chat-copy h2 { font-size: clamp(28px,3.4vw,44px); margin: 16px 0; }

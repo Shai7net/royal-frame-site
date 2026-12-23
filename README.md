@@ -57,6 +57,10 @@ with pause, replay and manual steps. Reduced-motion preferences disable automati
 The chat directory approvals are based on the owner's confirmation on December 22, 2026.
 The site links to the connection guide until exact directory listing URLs are available.
 
+ChatGPT/OpenAI and Claude marks are provided by
+[Lobe Icons](https://github.com/lobehub/lobe-icons) under the included
+[MIT license](assets/lobe-icons-LICENSE).
+
 ## Public contact
 
 Royal Frame is developed and operated by Shai Tiri and distributed under the HayotzerAI brand.
