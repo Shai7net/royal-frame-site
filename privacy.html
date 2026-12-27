@@ -9,7 +9,7 @@
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header"><div class="nav-shell"><a class="brand" href="index.html"><img src="assets/royal-mark.webp" alt=""><span>Royal Frame<small>by HayotzerAI</small></span></a><nav class="nav-links"><a href="index.html">Home</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav></div></header>
   <main id="main">
-    <section class="page-hero"><div class="content-shell"><p class="eyebrow">Legal · Privacy</p><h1>Royal Frame Privacy Policy</h1><p class="lead">Effective August 23, 2026 · Updated November 18, 2026</p></div></section>
+    <section class="page-hero"><div class="content-shell"><p class="eyebrow">Legal · Privacy</p><h1>Royal Frame Privacy Policy</h1><p class="lead">Effective August 23, 2026 · Updated December 28, 2026</p></div></section>
     <section class="section compact"><div class="content-shell legal-layout">
       <article class="legal-copy">
         <h2 id="who">1. Who we are</h2>
@@ -23,13 +23,15 @@
         <p><strong>Device information.</strong> For connected screens and controllers we may process a device identifier and name, platform, application version, device role, last-online time, connection status and approximate local media-cache size.</p>
         <p><strong>Pairing information.</strong> Short-lived pairing codes and pairing records connect a new screen or controller to a household.</p>
         <p><strong>Messages.</strong> We process a message's text, title, template, orientation, sender identifier, creation time and delivery state, including whether a screen received, displayed or acknowledged it.</p>
+        <p><strong>Private groups.</strong> If you create or join a private group, we process the group's name, the name you choose to show in it, your role and membership, invitations, requests to join, which of your screens show the group, the messages you send to it, and for each photo or video a file name, a small thumbnail and its Google Drive link. We also keep your own choices, such as people you hid or blocked, and reports you send. See <a href="#groups">Private groups</a>.</p>
+        <p><strong>Notification address.</strong> If you are in a private group and allow notifications, we store an address that Firebase Cloud Messaging assigns to your phone, so that we can tell you when something new arrives.</p>
         <p><strong>Display and playback information.</strong> We process display settings, playlists, media order, hidden selections, playback state and remote-control instructions.</p>
         <p><strong>Media information.</strong> We may process file names, media types, file identifiers, download links, sharing and delivery status, small thumbnails and live screen-preview images.</p>
         <p><strong>Approximate location.</strong> If you enable the optional weather feature and grant permission, the app reads the device's last known approximate location. Coordinates are rounded to approximately area-level precision before being sent to Open-Meteo. We do not store location in our Firestore database.</p>
         <p><strong>Store information.</strong> Google Play and Microsoft Store may provide aggregate installation, performance or crash information under their own privacy policies. Royal Frame does not include an independent advertising, analytics or behavioral-tracking SDK.</p>
 
         <h2 id="purposes">3. How we use information</h2>
-        <p>We use information to authenticate users; connect users, controllers and screens; manage households and permissions; transfer selected media; deliver messages and acknowledgements; synchronize playlists, settings and playback; provide optional weather; show screen status and previews; maintain security and reliability; diagnose errors; prevent abuse; process privacy requests; and comply with applicable law.</p>
+        <p>We use information to authenticate users; connect users, controllers and screens; manage households and permissions; transfer selected media; deliver messages and acknowledgements; run private groups and send notifications about them; review reports; synchronize playlists, settings and playback; provide optional weather; show screen status and previews; maintain security and reliability; diagnose errors; prevent abuse; process privacy requests; and comply with applicable law.</p>
         <p>Where GDPR or similar law applies, the legal bases are performance of a contract, consent for optional permissions, legitimate interests in securing and maintaining the Service, and compliance with legal obligations. You may withdraw consent for an optional feature by disabling it or revoking its permission.</p>
 
         <h2 id="media">4. Photos, videos and Google Drive</h2>
@@ -39,10 +41,20 @@
         <p>Small compressed thumbnails and live screen-preview images are stored in Google Cloud Firestore so authorized household members can recognize playlist items and see what a connected screen is displaying.</p>
         <p>Depending on the selected option, Royal Frame may delete its Drive copy after delivery or leave it in the uploader's Drive. The Drive owner may remove the file or revoke its permission. Deleting a Royal Frame account does not necessarily delete files remaining in the user's Drive or copies already downloaded to devices.</p>
 
-        <h2 id="providers">5. Service providers</h2>
+        <h2 id="groups">5. Private groups</h2>
+        <p>A private group is joined only by invitation, and the group's owner or a manager approves each person. Groups are not public and cannot be searched for.</p>
+        <p><strong>Who sees what.</strong> Approved members see the group's name, the names members chose to show, and what is sent to the group. It can also appear on the screens that members choose to connect, where other people in the room may see it. Somebody who holds an invitation sees the group's name and the name of the person who invited them. Your email address is not shown to the group. Joining a group does not give its members access to your Home, your screens or your other photos.</p>
+        <p><strong>Photos and videos.</strong> The file itself stays in the sender's Google Drive and is shared through an “anyone with the link” address that group members receive. Somebody who already has the link, or a copy on their device, may keep it after leaving the group. The sender can delete the file or revoke its link in Google Drive.</p>
+        <p><strong>How long it is shown.</strong> A group message is shown for up to one day and a photo or video for up to 30 days. Expired messages, thumbnails, links and invitations are then deleted automatically from our database, usually within a few days.</p>
+        <p><strong>Leaving and closing.</strong> When you leave or are removed, you stop receiving the group. When its owner closes a group, it disappears for everyone. Its messages and photos are deleted as described above; the closed group’s name and member list are kept until its owner’s account is deleted or somebody asks us to erase them.</p>
+        <p><strong>Notifications.</strong> A notification that passes through Firebase Cloud Messaging says only that something arrived and in which group, using internal identifiers. It does not contain the message, the photo or anybody's name; your phone reads those from our database itself. You can turn notifications off for each group, and the address is erased when they are off for all of them.</p>
+        <p><strong>Reports.</strong> When you report something, Shai Tiri may read the reported message, open the reported photo or video, and see who sent it, in order to decide whether to remove it. The group is not told who reported. An answered report is kept for up to 180 days.</p>
+
+        <h2 id="providers">6. Service providers</h2>
         <ul>
           <li><strong>Google Firebase Authentication</strong> authenticates users and devices.</li>
-          <li><strong>Google Cloud Firestore</strong> stores and synchronizes household, device, message, media-transfer, preview, playlist and settings data.</li>
+          <li><strong>Google Cloud Firestore</strong> stores and synchronizes household, private-group, device, message, media-transfer, preview, playlist and settings data.</li>
+          <li><strong>Google Cloud Functions and Firebase Cloud Messaging</strong> send notifications about private groups.</li>
           <li><strong>Google Firebase Hosting</strong> hosts legal, deletion and pairing pages.</li>
           <li><strong>Google Drive</strong> transfers user-selected photographs and videos.</li>
           <li><strong>Open-Meteo</strong> receives rounded coordinates only when optional weather is enabled.</li>
@@ -50,45 +62,45 @@
         </ul>
         <p>These providers process information under their own terms and privacy policies. Information may be processed outside Israel or the user's country, including in the United States, subject to the provider's applicable transfer safeguards.</p>
 
-        <h2 id="not-do">6. What we do not do</h2>
+        <h2 id="not-do">7. What we do not do</h2>
         <p>We do not sell personal information, share it with data brokers, display third-party advertising, use it for targeted advertising, track users across unrelated apps or websites, or use photographs, videos or messages to train artificial-intelligence models. We do not intentionally collect health, financial or biometric information.</p>
 
-        <h2 id="retention">7. Retention and deletion</h2>
+        <h2 id="retention">8. Retention and deletion</h2>
         <p>Account, household and membership records are generally retained while the account or household remains active. Messages and acknowledgements remain until removed by an authorized user or household manager, the household is deleted, or account deletion removes or anonymizes them. Media-transfer records and thumbnails may remain while media is part of the household library. A live preview is replaced by a newer preview and may be deleted by a household manager. Pairing codes expire by design.</p>
-        <p>A verified deletion request starts an access-controlled process intended to remove the sign-in account, memberships and controller-device links promptly and no later than 30 days after verification, except where information must be retained for legal, security or dispute-resolution purposes. Shared households may remain available to their other users, with retained authorship information anonymized where appropriate.</p>
+        <p>A verified deletion request starts an access-controlled process intended to remove the sign-in account, memberships and controller-device links promptly and no later than 30 days after verification, except where information must be retained for legal, security or dispute-resolution purposes. Shared households may remain available to their other users, with retained authorship information anonymized where appropriate. Private groups you own are closed and deleted for everyone, and what you sent to other groups is deleted from them.</p>
         <p>Local media and files remaining in a personal Google Drive are not necessarily removed automatically. Users can delete those copies directly.</p>
 
-        <h2 id="security">8. Security</h2>
+        <h2 id="security">9. Security</h2>
         <p>Royal Frame uses HTTPS in transit. Access to household information is restricted through authentication and server-side Firestore rules. Pairing codes are temporary, and Google Drive authorization uses OAuth with limited scopes. No electronic service can guarantee absolute security.</p>
 
-        <h2 id="rights">9. User choices and rights</h2>
+        <h2 id="rights">10. User choices and rights</h2>
         <p>Depending on applicable law, you may request access, correction, deletion, restriction, objection or portability, and may withdraw consent for optional processing. You may also revoke permissions, disable weather or location, disconnect a screen, sign out, stop the Android overlay, remove local media, revoke Drive sharing or request account deletion.</p>
         <p>Requests may be sent to <a href="mailto:royalframe.net@gmail.com?subject=Royal%20Frame%20Privacy%20Request">royalframe.net@gmail.com</a>. We may request reasonable information to verify identity. EEA and UK users may complain to their local supervisory authority; Israeli users may contact the Israeli Privacy Protection Authority.</p>
 
-        <h2 id="permissions">10. Application permissions</h2>
+        <h2 id="permissions">11. Application permissions</h2>
         <ul>
           <li><strong>Photos and videos:</strong> display selected media and prepare selected media for sharing.</li>
           <li><strong>Display over other apps:</strong> optionally display the frame, widgets and household messages on Android.</li>
-          <li><strong>Notifications:</strong> show pairing, foreground-operation, message or screen-status information.</li>
+          <li><strong>Notifications:</strong> show pairing, foreground-operation, message, private-group or screen-status information.</li>
           <li><strong>Approximate location:</strong> optional weather only.</li>
           <li><strong>Start at boot:</strong> let supported wall displays resume after restart.</li>
           <li><strong>Internet and network:</strong> authentication, synchronization, media transfer, weather and requested online features.</li>
         </ul>
 
-        <h2 id="children">11. Children</h2>
+        <h2 id="children">12. Children</h2>
         <p>Royal Frame accounts and online services are intended for adults aged 18 or older. We do not knowingly collect personal information from children. Contact us if you believe a child created an account or information about a child was collected improperly.</p>
 
-        <h2 id="assistants">12. Connected chat assistants</h2>
-        <p>If you connect Royal Frame to a chat assistant, such as ChatGPT or Claude, you sign in with Google on a Royal Frame page, pair the assistant like a remote with the pairing code shown on your main screen, and choose what it may do: send messages and reminders, read messages you sent, or change display settings. You also choose which screens it may reach.</p>
+        <h2 id="assistants">13. Connected chat assistants</h2>
+        <p>If you connect Royal Frame to a chat assistant, such as ChatGPT, Claude or Muse, you sign in with Google on a Royal Frame page, pair the assistant like a remote with the pairing code shown on your main screen, and choose what it may do: send messages and reminders, read messages you sent, or change display settings. You also choose which screens it may reach.</p>
         <p>The assistant then appears in your Home&#39;s device list, where you or a Home manager can remove it at any time. Disconnecting it in the assistant also ends access. Every action the assistant prepares is shown to you first and runs only after you approve it.</p>
         <p>To act for you, our server keeps an encrypted copy of your Royal Frame sign-in token and a record of the permissions you granted. It does not store your conversations. The assistant receives only what Royal Frame returns to it, such as the names of your screens and messages you sent. Messages you ask it to send are stored like any other Royal Frame message.</p>
-        <p>The assistant&#39;s own provider (for example OpenAI or Anthropic) processes your conversation under its own privacy policy.</p>
+        <p>The assistant&#39;s own provider (for example OpenAI, Anthropic or Meta) processes your conversation under its own privacy policy.</p>
 
-        <h2 id="changes">13. Changes and contact</h2>
+        <h2 id="changes">14. Changes and contact</h2>
         <p>We may update this policy when features, providers, laws or data practices change. We will update the effective date and, for material changes, may also provide notice in the application or another appropriate channel.</p>
         <p><strong>Data controller:</strong><br>Shai Tiri<br>37 Zamir Street<br>Arad, Israel<br><a href="mailto:royalframe.net@gmail.com">royalframe.net@gmail.com</a></p>
       </article>
-      <nav class="legal-nav" aria-label="Policy sections"><strong>On this page</strong><a href="#who">Who we are</a><a href="#information">Information</a><a href="#media">Media and Drive</a><a href="#providers">Providers</a><a href="#retention">Retention</a><a href="#rights">Your rights</a><a href="#assistants">Chat assistants</a><a href="#changes">Contact</a></nav>
+      <nav class="legal-nav" aria-label="Policy sections"><strong>On this page</strong><a href="#who">Who we are</a><a href="#information">Information</a><a href="#media">Media and Drive</a><a href="#groups">Private groups</a><a href="#providers">Providers</a><a href="#retention">Retention</a><a href="#rights">Your rights</a><a href="#assistants">Chat assistants</a><a href="#changes">Contact</a></nav>
     </div></section>
   </main>
   <footer class="site-footer"><div class="content-shell footer-grid"><div><h3>Royal Frame</h3><p class="muted">Developed and operated by Shai Tiri.</p></div><div><h3>Help</h3><a href="support.html">Support</a><a href="delete-account.html">Account deletion</a></div><div><h3>Legal</h3><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a></div></div><div class="content-shell footer-note">© <span data-year>2026</span> Shai Tiri · HayotzerAI is a brand name.</div></footer>
