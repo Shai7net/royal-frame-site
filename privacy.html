@@ -27,7 +27,8 @@
         <p><strong>Notification address.</strong> If you are in a private group and allow notifications, we store an address that Firebase Cloud Messaging assigns to your phone, so that we can tell you when something new arrives.</p>
         <p><strong>Display and playback information.</strong> We process display settings, playlists, media order, hidden selections, playback state and remote-control instructions.</p>
         <p><strong>Media information.</strong> We may process file names, media types, file identifiers, download links, sharing and delivery status, small thumbnails and live screen-preview images.</p>
-        <p><strong>Weather and approximate location.</strong> Weather is optional, and there are two ways to get it. If you grant the location permission, the app reads the device's last known approximate location, rounds the coordinates to area-level precision and sends them to Open-Meteo. We do not store a location read from a device in our Firestore database.</p>
+        <p><strong>Weather and approximate location.</strong> Weather is optional, and there are three ways to get it. If you grant the location permission on a screen, the app there reads the device's last known approximate location, rounds the coordinates to area-level precision and sends them to Open-Meteo. We do not store that location in our Firestore database.</p>
+        <p><strong>Your phone's area.</strong> On the phone you control a screen with, you can press “Use this phone's location”. The app then reads the phone's approximate location once, at that moment, and rounds it to area-level precision. It does not follow the phone afterwards. The rounded coordinates are sent to the geocoding service of your Android phone, which is usually provided by Google, to get the name of the area, and to Open-Meteo to get the weather. The area's name and rounded coordinates are then kept like a city you choose, as described next.</p>
         <p><strong>A city you choose.</strong> Instead, you can type the name of a city, and no location permission is needed. The name you type is sent to Open-Meteo to find the city, and the city's rounded coordinates are then sent to it to get the weather. The name and rounded coordinates of the city you choose are stored with that screen's settings in our Firestore database, so that your phone and the screen show the same city. Members of your Home can see it. You can change or remove the city at any time, and it is erased when the last person in that Home deletes their account. A Home that other people still use keeps it.</p>
         <p><strong>Store information.</strong> Google Play and Microsoft Store may provide aggregate installation, performance or crash information under their own privacy policies. Royal Frame does not include an independent advertising, analytics or behavioral-tracking SDK.</p>
 
@@ -59,6 +60,7 @@
           <li><strong>Google Firebase Hosting</strong> hosts legal, deletion and pairing pages.</li>
           <li><strong>Google Drive</strong> transfers user-selected photographs and videos.</li>
           <li><strong>Open-Meteo</strong> receives rounded coordinates only when optional weather is enabled, and the name you type when you search for a city.</li>
+          <li><strong>Your phone's geocoding service</strong>, usually Google's, receives rounded coordinates only when you press “Use this phone's location”.</li>
           <li><strong>Google Play and Microsoft Store</strong> distribute the applications and operate store services.</li>
         </ul>
         <p>These providers process information under their own terms and privacy policies. Information may be processed outside Israel or the user's country, including in the United States, subject to the provider's applicable transfer safeguards.</p>
@@ -83,7 +85,7 @@
           <li><strong>Photos and videos:</strong> display selected media and prepare selected media for sharing.</li>
           <li><strong>Display over other apps:</strong> optionally display the frame, widgets and household messages on Android.</li>
           <li><strong>Notifications:</strong> show pairing, foreground-operation, message, private-group or screen-status information.</li>
-          <li><strong>Approximate location:</strong> optional weather only, and not needed when you choose a city.</li>
+          <li><strong>Approximate location:</strong> optional weather only, and not needed when you type a city.</li>
           <li><strong>Start at boot:</strong> let supported wall displays resume after restart.</li>
           <li><strong>Internet and network:</strong> authentication, synchronization, media transfer, weather and requested online features.</li>
         </ul>
