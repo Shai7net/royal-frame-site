@@ -91,8 +91,31 @@
     start = null;
   });
 
-  // Native fragment links remain usable without JS or dialog support.
+  // Keep the YouTube and guide links usable without JS or dialog support.
   if (window.HTMLDialogElement) {
+    const filmLink = find(".film-link");
+    const film = find("dialog.film");
+    filmLink.setAttribute("aria-haspopup", "dialog");
+    filmLink.addEventListener("click", event => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      // No player or third-party requests until the visitor chooses to watch.
+      const player = document.createElement("iframe");
+      player.title = root.lang === "he" ? "סרטון היכרות עם Royal Frame" : "Introducing Royal Frame";
+      player.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+      player.referrerPolicy = "strict-origin-when-cross-origin";
+      player.src = `https://www.youtube-nocookie.com/embed${filmLink.pathname}?autoplay=1&playsinline=1&rel=0&hl=${root.lang}`;
+      film.append(player);
+      film.showModal();
+    });
+    film.addEventListener("click", event => {
+      if (event.target === film || event.target.closest(".close")) film.close();
+    });
+    film.addEventListener("close", () => {
+      film.querySelector("iframe")?.remove();
+      filmLink.focus({ preventScroll: true });
+    });
+
     document.querySelectorAll(".guide-link").forEach(link => {
       const guide = find(link.hash);
       const dialog = document.createElement("dialog");

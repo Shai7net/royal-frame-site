@@ -11,8 +11,9 @@ Microsoft Store fields:
 - Support contact: <https://shai7net.github.io/royal-frame-site/support.html>
 - Privacy policy: <https://shai7net.github.io/royal-frame-site/privacy.html>
 
-The site contains no analytics, cookies, build step or external runtime dependency. It is designed
-to be served directly by GitHub Pages from the `main` branch root.
+The static site is served directly by GitHub Pages from the `main` branch root, with no build step,
+first-party cookies or analytics. The optional concept film loads YouTube's privacy-enhanced player
+only on request. Without JavaScript the same link opens the film on YouTube.
 
 ## Download destinations
 
@@ -51,7 +52,7 @@ sample collection on Unsplash, in file-number order
 The walkthrough uses the 2026-12-21 Android tablet screenshots with sample data.
 Heebo is served locally under the [SIL Open Font License](assets/Heebo-OFL.txt).
 
-The owner-supplied gold icon is `assets/royal-mark.webp`. The message walkthrough uses
+The owner-supplied blue-on-gold glass icon is `assets/royal-mark.webp`. The message walkthrough uses
 Android's original open and closed scroll artwork. It runs locally, once when visible,
 with pause, replay and manual steps. Reduced-motion preferences disable automatic playback.
 The chat directory approvals are based on the owner's confirmation on December 22, 2026.
